@@ -30,3 +30,7 @@ Este projeto tem como objetivo desenvolver um sistema de Dispensador de álcool 
 # Esquema de montagem
 
 ![](https://github.com/carolinadiasdc/projeto_iot_/blob/master/projeto_sim.PNG)
+
+# Bibliotecas utilizadas
+[ESP8266 core for Arduino](https://github.com/esp8266/Arduino)
+<br> [PubSubClient](https://github.com/knolleary/pubsubclient)
