@@ -1,3 +1,5 @@
+# Dispensador automático para Álcool - Gel
+
 Projeto para a disciplina de Objetos Inteligentes e Conectados da Universidade Presbiteriana Mackenzie
 <br> Análise e Desenvolvimento de Sistemas - 2020 | 1° - Turma 5J
 <br> Professor Orientador: Wilian Franca Costa
@@ -6,3 +8,24 @@ Integrantes:
 
 Ana Carolina Dias da Cunha
 <br> Stefan Jong Heun Oh
+
+
+
+# Sobre o Projeto
+
+Este projeto tem como objetivo desenvolver um sistema de Dispensador de álcool gel sensorial completamente automatizado, sem que haja a necessidade de contato e /ou toque dos múltiplos usuários. Este Dispensador identificará o movimento de até 20cm, através de um sensor instalado e em 300 milissegundos dispensará o conteúdo por 3 segundos.
+
+# Componentes
+
+* UNO + WIFI – R3 -ATMEGA328 -ESP8266-32MB
+* Servo Motor PRO MG 946R
+* Protoboard 830 MB – 102
+* Jumpers (FIOS) macho - macho
+* Jumpers (FIOS) macho - fêmea
+* Sensor Ultrassônico HC-SR04
+* Fonte de Alimentação 5V 1A
+* Interruptor Chave Gangorra Redonda Liga Desliga
+
+
+
+
