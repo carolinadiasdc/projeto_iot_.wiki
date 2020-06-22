@@ -27,5 +27,6 @@ Este projeto tem como objetivo desenvolver um sistema de Dispensador de álcool 
 * Interruptor Chave Gangorra Redonda Liga Desliga
 
 
+# Esquema de montagem
 
-
+![](https://github.com/carolinadiasdc/projeto_iot_/blob/master/projeto_sim.PNG)
