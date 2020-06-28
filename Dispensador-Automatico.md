@@ -13,11 +13,12 @@ Ana Carolina Dias da Cunha
 
 # Sobre o Projeto
 
-Este projeto tem como objetivo desenvolver um sistema de Dispensador de álcool gel sensorial completamente automatizado, sem que haja a necessidade de contato e /ou toque dos múltiplos usuários. Este Dispensador identificará o movimento de até 20cm, através de um sensor instalado e em 300 milissegundos dispensará o conteúdo por 3 segundos.
+Este projeto tem como objetivo desenvolver um sistema de Dispensador de álcool gel sensorial completamente automatizado, sem que haja a necessidade de contato e /ou toque dos múltiplos usuários. Este Dispensador identificará o movimento de até 20cm, através de um sensor instalado e em 500 milissegundos dispensará o conteúdo.
 
 # Componentes
 
-* UNO + WIFI – R3 -ATMEGA328 -ESP8266-32MB
+* NodeMCU- ESP8266
+* Placa Leonardo R3
 * Servo Motor PRO MG 946R
 * Protoboard 830 MB – 102
 * Jumpers (FIOS) macho - macho
